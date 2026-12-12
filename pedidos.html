@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Consulta tu pedido | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="store.js"></script>
+    <script defer src="checkout.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">XOCHI · TIENDA INTERNACIONAL</span>
+        <h1>Consulta tu pedido</h1>
+      </section>
+      <section class="section editorial">
+        <p>Introduce el identificador privado mostrado tras la confirmación de tu compra.</p>
+        <form id="track-form"><label>Identificador de pedido<input required id="track-id" maxlength="64" autocomplete="off" placeholder="Identificador de compra"></label><button class="primary">Consultar estado</button></form>
+        <div id="track-result" role="status"></div>
+      </section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

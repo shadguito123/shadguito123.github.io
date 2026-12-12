@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cultura y juego | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">APRENDE · RESPETA · CUIDA</span>
+        <h1>Raíces que florecen</h1>
+      </section>
+      <section class="section"><span class="eyebrow">CAMPAÑAS DE CONCIENTIZACIÓN</span>
+        <h2>Moda con propósito</h2>
+        <p>Cuatro mensajes para compartir y reflexionar sobre el impacto de nuestras decisiones.</p>
+        <div class="flyer-grid">
+          <article class="flyer-card verde">
+            <div class="flyer-top"><span>XOCHI • CAMPAÑA 01</span><span>♻</span></div>
+            <div class="flyer-icon" aria-hidden="true">♻</div>
+            <h3>CUIDA LO QUE VISTES</h3>
+            <p class="flyer-lead">Una prenda que dura es una oportunidad para consumir menos.</p>
+            <p>Repara antes de reemplazar. Lava según las indicaciones. Dona o reutiliza lo que ya no uses.</p>
+            <footer>El arte de vestir lo que florece</footer><button class="flyer-download" data-flyer="01" type="button">Descargar flyer ↓</button></article>
+          <article class="flyer-card rosa">
+            <div class="flyer-top"><span>XOCHI • CAMPAÑA 02</span><span>✿</span></div>
+            <div class="flyer-icon" aria-hidden="true">✿</div>
+            <h3>CADA PUNTADA CUENTA</h3>
+            <p class="flyer-lead">La ropa típica transmite saberes, identidad y memoria.</p>
+            <p>Pregunta por su origen. Reconoce a quienes la elaboran. Respeta los diseños y sus significados.</p>
+            <footer>El arte de vestir lo que florece</footer><button class="flyer-download" data-flyer="02" type="button">Descargar flyer ↓</button></article>
+          <article class="flyer-card oro">
+            <div class="flyer-top"><span>XOCHI • CAMPAÑA 03</span><span>✧</span></div>
+            <div class="flyer-icon" aria-hidden="true">✧</div>
+            <h3>COMPRA CON CONCIENCIA</h3>
+            <p class="flyer-lead">El valor de una prenda va más allá de su precio.</p>
+            <p>Prefiere calidad y durabilidad. Infórmate sobre materiales. Apoya condiciones justas de trabajo.</p>
+            <footer>El arte de vestir lo que florece</footer><button class="flyer-download" data-flyer="03" type="button">Descargar flyer ↓</button></article>
+          <article class="flyer-card azul">
+            <div class="flyer-top"><span>XOCHI • CAMPAÑA 04</span><span>❖</span></div>
+            <div class="flyer-icon" aria-hidden="true">❖</div>
+            <h3>TRADICIÓN QUE FLORECE</h3>
+            <p class="flyer-lead">La cultura mexicana es diversa y está viva.</p>
+            <p>Conoce distintas comunidades. Evita generalizar sus tradiciones. Comparte sus historias con respeto.</p>
+            <footer>El arte de vestir lo que florece</footer><button class="flyer-download" data-flyer="04" type="button">Descargar flyer ↓</button></article>
+        </div>
+      </section>
+      <section class="section memory-section" id="memorama"><span class="eyebrow">JUEGA Y APRENDE</span>
+        <h2>Memorama XOCHI</h2>
+        <p>Encuentra las seis parejas de prendas. Cada acierto revela una idea sobre el cuidado de la ropa y el respeto cultural.</p>
+        <div class="memory-dashboard">
+          <div><small>Movimientos</small><strong id="moves">0</strong></div>
+          <div><small>Parejas</small><strong id="pairs">0 / 6</strong></div><button id="restart-game" class="primary" type="button">Reiniciar</button></div>
+        <div id="memory-board" class="memory-board"></div>
+        <p id="memory-status" role="status" aria-live="polite">Selecciona dos cartas.</p>
+      </section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Diseña tu XOCHI | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="designer.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">ESTUDIO DE PERSONALIZACIÓN</span>
+        <h1>Diseña tu XOCHI</h1>
+      </section>
+      <section class="section studio">
+        <div class="preview">
+          <div class="preview-top"><span>VISTA EN VIVO</span><button id="flip" class="secondary" type="button">Ver espalda</button></div><svg id="design-svg" viewBox="0 0 500 520" role="img" aria-label="Vista previa de la prenda personalizada"></svg>
+          <p id="preview-label" aria-live="polite"></p><button id="download-design" class="secondary">Descargar diseño SVG ↓</button></div>
+        <form id="design-form">
+          <h2>Hazla tuya.</h2><label>1. Elige tu prenda<select id="garment"></select></label>
+          <div class="form-pair"><label>2. Color de tela<input type="color" id="fabric" value="#f4d9aa"></label><label>Color del bordado<input type="color" id="thread" value="#a92442"></label></div><label>3. Motivo<select id="motif"><option value="floral">Floral</option><option value="geometrico">Geométrico</option><option value="greca">Greca</option><option value="ninguno">Sin bordado</option></select></label><label>4. Ubicación<select id="placement"><option value="todo">Toda la prenda</option><option value="pecho">Zona superior</option><option value="bajo">Borde inferior</option></select></label><label>5. Texto o iniciales (opcional)<input id="initials" maxlength="18" placeholder="Ej. XOCHI"></label><label>6. Talla<select id="design-size"><option>CH</option><option selected>M</option><option>G</option><option>EG</option></select></label><label>Notas adicionales<textarea id="notes" maxlength="250" rows="3" placeholder="Describe algún detalle especial"></textarea></label>
+          <div class="total">Precio estimado <strong id="design-price"></strong></div><button class="primary" type="submit">Agregar diseño a mi bolsa</button><button class="secondary" type="reset">Restablecer diseño</button>
+          <p class="note">Vista ilustrativa, no representa una fotografía ni confirma disponibilidad de materiales.</p>
+        </form>
+      </section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

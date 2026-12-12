@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sugerencias | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="sugerencias.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">DISEÑEMOS JUNTOS</span>
+        <h1>Tu idea puede florecer</h1>
+      </section>
+      <section class="section">
+        <h2>Próximas colecciones</h2>
+        <p>Explora las propuestas de XOCHI y elige la que más te gustaría encontrar en la tienda.</p>
+        <div class="feature-grid">
+          <article class="feature"><span>✿</span><small>PROPUESTA · NO DISPONIBLE</small>
+            <h3>Gabardina bordada</h3>
+            <p>Abrigo contemporáneo con detalles textiles.</p><button type="button" class="secondary idea" data-idea="Gabardina bordada">Me interesa</button></article>
+          <article class="feature"><span>✿</span><small>PROPUESTA · NO DISPONIBLE</small>
+            <h3>Mochila artesanal</h3>
+            <p>Accesorio con motivos florales.</p><button type="button" class="secondary idea" data-idea="Mochila artesanal">Me interesa</button></article>
+          <article class="feature"><span>✿</span><small>PROPUESTA · NO DISPONIBLE</small>
+            <h3>Overol bordado</h3>
+            <p>Prenda casual para una colección juvenil.</p><button type="button" class="secondary idea" data-idea="Overol bordado">Me interesa</button></article>
+          <article class="feature"><span>✿</span><small>PROPUESTA · NO DISPONIBLE</small>
+            <h3>Kimono de inspiración mexicana</h3>
+            <p>Prenda abierta con identidad textil contemporánea.</p><button type="button" class="secondary idea" data-idea="Kimono de inspiración mexicana">Me interesa</button></article>
+          <article class="feature"><span>✿</span><small>PROPUESTA · NO DISPONIBLE</small>
+            <h3>Conjunto infantil</h3>
+            <p>Camisa y pantalón coordinados.</p><button type="button" class="secondary idea" data-idea="Conjunto infantil">Me interesa</button></article>
+          <article class="feature"><span>✿</span><small>PROPUESTA · NO DISPONIBLE</small>
+            <h3>Zapatos con aplicaciones textiles</h3>
+            <p>Calzado con detalles decorativos.</p><button type="button" class="secondary idea" data-idea="Zapatos con aplicaciones textiles">Me interesa</button></article>
+        </div>
+      </section>
+      <section class="section contact" id="idea-form">
+        <div>
+          <h2>Cuéntanos tu propuesta</h2>
+          <p>¿Qué prenda añadirías a nuestro catálogo? Describe su estilo, materiales y colores.</p>
+          <p class="note">Las sugerencias quedan guardadas en este navegador. No se envían a un servidor.</p>
+        </div>
+        <form id="suggestion-form"><label>Nombre (opcional)<input name="nombre" maxlength="80" autocomplete="name"></label><label>Prenda propuesta<input id="idea-name" name="prenda" required maxlength="100"></label><label>Categoría<select name="categoria"><option>Mujer</option><option>Hombre</option><option>Unisex</option><option>Infantil</option><option>Accesorios</option></select></label><label>Descripción de tu idea<textarea name="descripcion" required maxlength="500" rows="4"></textarea></label><label>Precio que considerarías adecuado (MXN, opcional)<input type="number" name="precio" min="1" max="100000" inputmode="numeric"></label><button class="primary">Guardar sugerencia</button>
+          <p id="suggestion-status" role="status"></p>
+        </form>
+      </section>
+      <section class="section">
+        <h2>Mis sugerencias</h2>
+        <div id="suggestions-list"></div><button id="export-ideas" class="secondary">Descargar mis sugerencias</button></section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Vestir con conciencia | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">TEXTILES · ECONOMÍA CIRCULAR</span>
+        <h1>Vestir con conciencia</h1>
+      </section>
+      <section class="section">
+        <h2>Empresas mexicanas que nos inspiran</h2>
+        <p>Propuesta de posibles aliados y proveedores para XOCHI. No representa convenios comerciales confirmados.</p>
+        <div class="feature-grid">
+          <article class="feature"><span>♻</span>
+            <h3>Novabori · Tlaxcala</h3>
+            <p>Marca mexicana que desarrolla telas recicladas aprovechando residuos de la industria textil. Posible colaboración: telas para colecciones de menor impacto.</p><a class="secondary" href="https://www.novabori.com/novabori" target="_blank" rel="noopener">Conoce su trabajo ↗</a></article>
+          <article class="feature"><span>✧</span>
+            <h3>Giotex · Yucatán</h3>
+            <p>Especialista en hilos y textiles elaborados a partir de fibras recicladas. Posible colaboración: evaluar hilos y materiales para futuras prendas.</p><a class="secondary" href="https://www.giotex.com.mx/" target="_blank" rel="noopener">Conoce su trabajo ↗</a></article>
+        </div>
+        <h2 class="spaced">Instituciones que fortalecen la cultura textil</h2>
+        <p>Referentes para futuras colaboraciones educativas y artesanales. No son afiliaciones confirmadas.</p>
+        <div class="feature-grid">
+          <article class="feature"><span>✦</span><small>Fomento artesanal</small>
+            <h3>FONART</h3>
+            <p>Ofrece programas de capacitación, producción y comercialización para personas artesanas que cumplen los requisitos.</p><a class="secondary" href="https://www.fonart.gob.mx/gobmx/mas_informacion_acopio_t008.html" target="_blank" rel="noopener">Sitio oficial ↗</a></article>
+          <article class="feature"><span>✦</span><small>Patrimonio y educación</small>
+            <h3>Museo Textil de Oaxaca</h3>
+            <p>Difunde técnicas textiles mediante exposiciones, talleres y encuentros de conocimiento.</p><a class="secondary" href="https://museotextildeoaxaca.org/museo/" target="_blank" rel="noopener">Sitio oficial ↗</a></article>
+          <article class="feature"><span>✦</span><small>Conservación y formación</small>
+            <h3>Centro de Textiles del Mundo Maya</h3>
+            <p>Investiga y conserva textiles mayas y cuenta con programas educativos y de capacitación.</p><a class="secondary" href="https://centrotextilesmayas.org/" target="_blank" rel="noopener">Sitio oficial ↗</a></article>
+        </div>
+        <h2 class="spaced">Nuestro plan de sostenibilidad</h2>
+        <div class="timeline">
+          <article>
+            <h3>Materiales</h3>
+            <p>Evaluar fibras recicladas, trazabilidad y calidad de los proveedores antes de comprar.</p>
+          </article>
+          <article>
+            <h3>Producción bajo pedido</h3>
+            <p>Explorar la personalización para reducir excedentes y aprovechar recortes.</p>
+          </article>
+          <article>
+            <h3>Transparencia y cultura</h3>
+            <p>Establecer acuerdos justos con creadores y documentar el origen de los materiales y diseños.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ayuda y condiciones | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">XOCHI · TIENDA INTERNACIONAL</span>
+        <h1>Ayuda y condiciones</h1>
+      </section>
+      <section class="section editorial">
+        <p class="note">Borrador operativo: el titular de XOCHI debe completar y aprobar sus condiciones, datos fiscales, privacidad y políticas antes de activar cobros reales.</p>
+        <details open>
+          <summary>¿Cómo se paga?</summary>
+          <p>El pago se realiza en Stripe Checkout, donde se capturan de forma segura los datos de tarjeta cuando la integración está habilitada. XOCHI no recibe ni almacena el número completo ni el CVC.</p>
+        </details>
+        <details>
+          <summary>¿A dónde se envía?</summary>
+          <p>Los destinos propuestos son México, Estados Unidos, Canadá y España. Los costos estimados se muestran antes del pago.</p>
+        </details>
+        <details>
+          <summary>¿Qué pasa con las devoluciones?</summary>
+          <p>La política definitiva de devoluciones, plazos, costos y condiciones de prendas personalizadas requiere aprobación antes del lanzamiento comercial.</p>
+        </details>
+        <details>
+          <summary>¿Cómo se manejan mis datos?</summary>
+          <p>La tienda guarda carrito y favoritos en tu navegador. Para un pago, Stripe procesa los datos de pago y entrega; el sistema conserva únicamente datos necesarios para identificar y verificar el pedido. El aviso de privacidad definitivo debe publicarse antes de operar.</p>
+        </details>
+        <details>
+          <summary>¿Puedo personalizar mi compra?</summary>
+          <p>Sí, utiliza el estudio visual y agrega tu diseño al carrito. La vista previa es ilustrativa y requiere confirmación de producción.</p>
+        </details><a class="primary" href="contacto.html">Contactar</a></section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

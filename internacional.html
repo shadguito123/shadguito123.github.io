@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>México al mundo | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">ESTRATEGIA DE INTERNACIONALIZACIÓN</span>
+        <h1>México al mundo</h1>
+      </section>
+      <section class="section">
+        <h2>Una identidad sin fronteras</h2>
+        <p>XOCHI busca proyectar el diseño mexicano en mercados internacionales, diferenciándose por la personalización y la identidad cultural. Los siguientes mercados son objetivos propuestos, no operaciones vigentes.</p>
+        <div class="feature-grid">
+          <article class="feature"><span>01</span>
+            <h3>Estados Unidos</h3>
+            <p>Explorar comunidades interesadas en la moda mexicana y comercio electrónico transfronterizo.</p>
+          </article>
+          <article class="feature"><span>02</span>
+            <h3>Canadá</h3>
+            <p>Evaluar tiendas especializadas y consumidores interesados en diseño independiente.</p>
+          </article>
+          <article class="feature"><span>03</span>
+            <h3>España</h3>
+            <p>Estudiar boutiques, ferias de moda y oportunidades de comercio digital en Europa.</p>
+          </article>
+        </div>
+        <h2 class="spaced">Ruta de expansión</h2>
+        <div class="timeline">
+          <article>
+            <h3>Validación nacional</h3>
+            <p>Probar diseños, costos, calidad y capacidad productiva.</p>
+          </article>
+          <article>
+            <h3>Prueba internacional</h3>
+            <p>Investigar demanda, requisitos de etiquetado, logística, costos y canales de venta.</p>
+          </article>
+          <article>
+            <h3>Alianzas comerciales</h3>
+            <p>Buscar distribuidores, participar en exposiciones y adaptar catálogo e idiomas según mercado.</p>
+          </article>
+        </div><a class="primary" href="contacto.html?tipo=Distribución">Proponer una alianza →</a></section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

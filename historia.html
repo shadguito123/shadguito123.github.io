@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>De nuestras raíces | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">NUESTRA HISTORIA · NUESTROS INICIOS</span>
+        <h1>De nuestras raíces</h1>
+      </section>
+      <section class="section editorial">
+        <h2>Una idea que floreció.</h2>
+        <p>XOCHI nace como un proyecto mexicano que imagina una forma de vestir nuestras raíces sin dejar de mirar hacia el futuro. La idea surge de observar cómo los colores, los bordados y las formas de las prendas tradicionales cuentan historias que merecen seguir vivas.</p>
+        <div class="timeline">
+          <article><span>01 / EL ORIGEN</span>
+            <h3>Una pregunta, una inspiración</h3>
+            <p>¿Cómo acercar la moda tradicional mexicana a nuevas generaciones? Esa pregunta da forma al concepto XOCHI.</p>
+          </article>
+          <article><span>02 / EL DESARROLLO</span>
+            <h3>Diseñar con identidad</h3>
+            <p>La colección propone siluetas cómodas, motivos florales y combinaciones contemporáneas, sin perder de vista el respeto al patrimonio cultural.</p>
+          </article>
+          <article><span>03 / EL FUTURO</span>
+            <h3>Crear juntos</h3>
+            <p>Queremos que cada persona participe en su diseño y que la marca construya relaciones responsables con productores nacionales.</p>
+          </article>
+        </div>
+        <p class="note">Narrativa propuesta de marca; puede ajustarse con las fechas y datos reales de sus fundadores.</p><a class="primary" href="mision-vision.html">Conoce nuestro propósito →</a></section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

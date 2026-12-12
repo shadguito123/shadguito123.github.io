@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Hablemos | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">ATENCIÓN · PEDIDOS · COLABORACIONES</span>
+        <h1>Hablemos</h1>
+      </section>
+      <section class="section contact">
+        <div>
+          <h2>Estamos para escucharte.</h2>
+          <p>Solicita detalles sobre prendas, personalización o distribución internacional.</p>
+          <p>Completa el formulario para preparar tu solicitud.</p>
+        </div>
+        <form id="contact"><label>Nombre completo<input required name="nombre" autocomplete="name" maxlength="100"></label><label>Correo electrónico<input required type="email" name="correo" autocomplete="email"></label><label>Celular<input type="tel" name="telefono" autocomplete="tel" inputmode="tel" pattern="[+0-9 ()-]{7,20}" placeholder="+52 55 1234 5678"></label><label>Motivo<select name="tipo" id="tipo"><option>Consulta general</option><option>Personalización</option><option>Distribución</option><option>Colaboración textil</option></select></label><label>Mensaje<textarea required name="mensaje" rows="5" maxlength="1500"></textarea></label><label class="check"><input type="checkbox" required> Entiendo que se trata de una solicitud local de demostración y no se enviará automáticamente.</label><button class="primary">Preparar solicitud</button>
+          <p id="contact-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

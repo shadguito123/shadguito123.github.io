@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Finalizar compra | XOCHI</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="store.js"></script>
+    <script defer src="checkout.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section class="page-hero"><span class="eyebrow">XOCHI · TIENDA INTERNACIONAL</span>
+        <h1>Finalizar compra</h1>
+      </section>
+      <section class="section checkout-layout">
+        <form id="checkout-form">
+          <h2>1. Entrega y pago</h2>
+          <p>Selecciona un destino para calcular el envío estimado. La dirección y el pago se completan en Stripe Checkout.</p><label>País de entrega / Country<select id="country"><option value="MX">México</option><option value="US">United States</option><option value="CA">Canada</option><option value="ES">España</option></select></label><label>Idioma del pago / Payment language<select id="locale"><option value="es">Español</option><option value="en">English</option></select></label><label>Moneda de cobro / Billing currency<select id="currency"><option value="mxn">MXN — pesos mexicanos</option></select></label>
+          <p class="note">Por el momento el cobro se realiza en MXN; tu banco puede convertirlo a moneda local.</p>
+          <div class="payment-panel">
+            <h3>Pago con tarjeta</h3>
+            <p>Visa · Mastercard · American Express</p>
+            <p>Los datos de tarjeta, vencimiento y CVC se introducen exclusivamente en el formulario seguro del proveedor de pagos.</p><strong id="payment-mode">Comprobando disponibilidad…</strong></div><label class="check"><input required type="checkbox"> He revisado el resumen y las condiciones de compra publicadas en <a href="ayuda.html">Ayuda</a>.</label><button class="primary" id="pay" disabled>Continuar a pago seguro →</button>
+          <p id="pay-status" role="status"></p>
+        </form>
+        <aside class="checkout-summary">
+          <h2>2. Tu pedido</h2>
+          <div id="checkout-items"></div>
+          <div class="total">Subtotal <strong id="subtotal"></strong></div>
+          <div class="total">Envío estimado <strong id="shipping"></strong></div>
+          <div class="total">Total estimado <strong id="grand-total"></strong></div>
+          <p class="note">Precios y tarifas de envío propuestos. Los impuestos y aranceles de importación pueden variar; no se incluyen automáticamente.</p><a class="secondary" href="index.html#coleccion">Seguir comprando</a></aside>
+      </section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

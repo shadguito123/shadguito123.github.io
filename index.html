@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="XOCHI | Moda mexicana inspirada en nuestras raíces.">
+    <title>XOCHI — El arte de vestir lo que florece</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="experiencia.js"></script>
+    <script defer src="store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">HECHO PARA CELEBRAR NUESTRAS RAÍCES · MÉXICO</div>
+    <header><a class="logo" href="index.html">✿ XOCHI<small>El arte de vestir lo que florece</small></a><button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav id="nav"><a href="index.html">Inicio</a><a href="index.html#coleccion">Tienda</a><a href="personalizar.html">Personaliza</a><a href="historia.html">Historia</a><a href="mision-vision.html">Misión y visión</a><a href="sostenibilidad.html">Sostenibilidad</a><a href="internacional.html">Internacional</a><a href="contacto.html">Contacto</a><a href="conciencia.html">Cultura y juego</a><a href="sugerencias.html">Sugerencias</a><a href="favoritos.html">Favoritos</a></nav><button id="bag" class="bag">Bolsa (<span id="count">0</span>)</button></header>
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-copy"><span class="eyebrow">DISEÑO CON IDENTIDAD</span>
+          <h1>El arte de vestir<br><em>lo que florece.</em></h1>
+          <p>Colores, historias y tradición mexicana en prendas que celebran quiénes somos.</p><a class="primary" href="#coleccion">Descubre la colección →</a> <a class="secondary" href="personalizar.html">Diseña tu prenda ↗</a></div>
+        <div class="hero-art" role="img" aria-label="Ilustración de huipil con flores y bordados mexicanos"><img src="assets/huipil.svg" alt=""></div><span class="hero-label">01 / COLECCIÓN RAÍCES</span></section>
+      <div class="band">✿ TRADICIÓN VIVA &nbsp; ✦ &nbsp; COLOR SIN FRONTERAS &nbsp; ✿ &nbsp; IDENTIDAD MEXICANA</div>
+      <section class="campaign-banner">
+        <div><span class="eyebrow">CAMPAÑA XOCHI</span>
+          <h2>Viste con orgullo. Cuida tus raíces.</h2>
+          <p>Descubre nuestros flyers educativos y juega al memorama de la cultura textil.</p><a class="primary" href="conciencia.html">Explorar cultura y juego →</a></div>
+        <div class="campaign-symbol" aria-hidden="true">✿</div>
+      </section>
+      <section id="coleccion" class="section"><span class="eyebrow">ENCUENTRA TU ESENCIA</span>
+        <h2>Nuestra colección</h2>
+        <p>Prendas que llevan a México en cada detalle.</p>
+        <div class="controls">
+          <div id="filters" aria-label="Categorías"></div><input id="search" type="search" placeholder="Buscar prendas..." aria-label="Buscar prendas"></div>
+        <div class="shop-tools"><label>Ordenar <select id="sort"><option value="">Destacados</option><option value="low">Menor precio</option><option value="high">Mayor precio</option><option value="name">Nombre A–Z</option></select></label><span>18 diseños · Precios en MXN</span></div>
+        <div id="products" class="products"></div>
+        <div class="suggestion-callout">
+          <h3>¿Qué prenda te gustaría ver en XOCHI?</h3>
+          <p>Ayúdanos a crear la próxima colección.</p><a class="primary" href="sugerencias.html">Proponer una prenda →</a></div>
+      </section>
+      <section id="historia" class="story">
+        <div class="story-art">✿<span>XOCHI</span>✿</div>
+        <div><span class="eyebrow">NUESTRA HISTORIA</span>
+          <h2>La tradición también<br>se viste.</h2>
+          <p>XOCHI nace como una propuesta de moda que honra la riqueza cultural de México. Nos inspiran las flores, la geometría textil y los colores de nuestras comunidades.</p>
+          <p>Buscamos unir la estética tradicional con un estilo contemporáneo, promoviendo el respeto por las expresiones culturales que nos inspiran.</p><a class="primary" href="#coleccion">Conoce nuestras prendas</a> <a class="secondary" href="historia.html">Nuestra historia →</a></div>
+      </section>
+      <section class="values">
+        <article>✿<h3>Identidad</h3>
+          <p>Inspiración en la diversidad cultural mexicana.</p>
+        </article>
+        <article>✧<h3>Diseño</h3>
+          <p>Tradición y estilo en una misma prenda.</p>
+        </article>
+        <article>♡<h3>Respeto</h3>
+          <p>Valoramos el origen y significado de los textiles.</p>
+        </article>
+      </section>
+      <section class="section"><span class="eyebrow">MÁS QUE MODA</span>
+        <h2>Conoce XOCHI</h2>
+        <div class="feature-grid"><a class="feature" href="personalizar.html"><span>✂</span>
+            <h3>Tu propio diseño</h3>
+            <p>Crea una prenda única.</p>Explorar →</a><a class="feature" href="mision-vision.html"><span>✿</span>
+            <h3>Nuestro propósito</h3>
+            <p>Lo que nos mueve.</p>Explorar →</a><a class="feature" href="sostenibilidad.html"><span>♻</span>
+            <h3>Responsabilidad</h3>
+            <p>El futuro de nuestros textiles.</p>Explorar →</a><a class="feature" href="internacional.html"><span>◎</span>
+            <h3>México al mundo</h3>
+            <p>Nuestros próximos horizontes.</p>Explorar →</a></div>
+      </section>
+      <section id="contacto" class="section contact">
+        <div><span class="eyebrow">HABLEMOS</span>
+          <h2>Queremos conocerte.</h2>
+          <p>¿Tienes dudas sobre nuestras prendas, tallas o pedidos?</p>
+          <p>Atención en línea · México</p>
+        </div>
+        <form id="contact"><label>Nombre<input required name="nombre" autocomplete="name"></label><label>Correo electrónico<input required type="email" name="correo" autocomplete="email"></label><label>Mensaje<textarea required name="mensaje" rows="4"></textarea></label><button class="primary">Preparar mensaje</button>
+          <p id="contact-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer><a class="logo" href="index.html">✿ XOCHI</a>
+      <p>El arte de vestir lo que florece</p><small>© <span id="year"></span> XOCHI · Proyecto de marca · Catálogo ilustrativo</small></footer>
+    <dialog id="cart">
+      <div class="cart-head">
+        <h2>Tu bolsa</h2><button id="close" aria-label="Cerrar bolsa">×</button></div>
+      <div id="cart-items"></div>
+      <div class="total">Total <strong id="total">$0</strong></div><button id="checkout" class="primary">Preparar pedido</button>
+      <p id="order" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
